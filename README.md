@@ -1,5 +1,30 @@
-# 💫 About Me:
-👋 Hi, I’m Paul Awolesi.<br>👀 I’m interested in Python, Reactjs, software development, data science and blockchain.<br>🌱 I’m currently building personal Python projects.<br>💞️ I’m looking to collaborate on any Python, react-based and blockchain project.<br>📫 You can contact my email bpawolesi@gmail.com
+# 💫 About Me  
+
+👋 Hi, I’m **Paul Awolesi** — a **Full-Stack Engineer** and **Cybersecurity Enthusiast** based in Poland.  
+
+🚀 I specialize in building **scalable web applications** with:  
+- **Frontend:** React, Next.js, TypeScript  
+- **Backend:** Django, FastAPI, Node.js  
+- **Databases:** PostgreSQL, MySQL, MongoDB  
+- **Cloud & DevOps:** AWS, GCP, Docker, GitHub Actions  
+
+🔭 **Currently working on:**  
+- AI-powered SaaS applications (documentation tools, recruiting platforms, budget forecasting systems)  
+- Expanding my expertise in **cybersecurity** (CompTIA path, security-focused projects)  
+- Building a portfolio of **short, impactful projects** that demonstrate technical depth and problem-solving skills  
+
+💡 **Areas of Interest:**  
+- 🔐 Cybersecurity & Data Protection  
+- 🤖 AI/ML for real-world applications  
+- 📊 Financial modeling & economic development software  
+- ⛓️ Blockchain & decentralized systems  
+
+🤝 **Looking to collaborate on:**  
+- AI, cybersecurity, and full-stack development projects  
+- Financial/enterprise system integrations  
+- Open-source contributions that make a real-world impact  
+
+📫 **Reach me at:** [bpawolesi@gmail.com](mailto:bpawolesi@gmail.com)  
 
 
 ## 🌐 Socials:
