@@ -14,4 +14,4 @@ My work includes agent execution tracing, document processing and AI-assisted wo
 
 Python, FastAPI, Django, TypeScript, React, Next.js, PostgreSQL, Docker and OpenAI Agents SDK.
 
-[LinkedIn](https://www.linkedin.com/in/paul-awolesi/) · [Email](mailto:bpawolesi@gmail.com)
+[Portfolio](https://paul-awolesi-portfolio.newdance2.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/paul-awolesi/) · [Email](mailto:bpawolesi@gmail.com)
