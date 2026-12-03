@@ -1,6 +1,8 @@
 # Paul Awolesi
 
-I'm an **AI Software Engineer** based in Poland. I build LLM applications and agent tooling, along with the Python APIs, React interfaces and data workflows that make them useful.
+**AI Solutions Architect & Full-Stack Engineer**
+
+I help businesses design, build, and deploy AI systems that automate complex workflows and aim to reduce operating costs. My focus is enterprise AI agents, intelligent document processing, and business process automation.
 
 My work includes agent execution tracing, document processing and AI-assisted workflows with human review. I use AI development tools for investigation, implementation and code review, and I stay responsible for understanding the changes and testing the behavior.
 
